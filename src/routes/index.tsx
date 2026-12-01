@@ -47,9 +47,15 @@ export default function Home() {
           <For each={catalog}>
             {(item) => (
               <li class="rounded-lg border border-border bg-card p-4">
-                <a href={item.href} class="font-medium text-foreground no-underline hover:underline">
-                  {item.name}
-                </a>
+                {item.href.startsWith("/") ? (
+                  <A href={item.href} class="font-medium text-foreground no-underline hover:underline">
+                    {item.name}
+                  </A>
+                ) : (
+                  <a href={item.href} class="font-medium text-foreground no-underline hover:underline">
+                    {item.name}
+                  </a>
+                )}
                 <p class="mt-1 text-sm text-muted-foreground">{item.blurb}</p>
               </li>
             )}

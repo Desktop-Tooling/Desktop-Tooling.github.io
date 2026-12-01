@@ -6,6 +6,11 @@ export type CatalogItem = {
 
 export const catalog: CatalogItem[] = [
   {
+    name: "Perfalyzer",
+    href: "/perfalyzer",
+    blurb: "Frame-timing lag/hitch analyzer, PresentMon A/B proof, and Vanguard-safe Windows display diagnostics.",
+  },
+  {
     name: "activity-map-shell",
     href: "https://github.com/Desktop-Tooling/activity-map-shell",
     blurb: "2D process map with blocks, a launcher, and window thumbnails.",

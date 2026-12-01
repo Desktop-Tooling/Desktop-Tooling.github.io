@@ -8,6 +8,7 @@ const rootDir = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 const STATIC_ROUTES = [
   "/",
+  "/perfalyzer",
   "/news",
   "/demos",
   "/demos/thumbelina",
