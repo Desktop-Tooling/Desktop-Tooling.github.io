@@ -14,7 +14,7 @@ const SOFTWARE_JSON_LD = JSON.stringify({
   name: "Perfalyzer",
   applicationCategory: "UtilitiesApplication",
   operatingSystem: "Windows 10, Windows 11, Linux, macOS",
-  softwareVersion: "0.1.0",
+  softwareVersion: "0.1.1",
   url: `${SITE_URL}/perfalyzer`,
   downloadUrl: RELEASES_URL,
   codeRepository: REPO_URL,
@@ -47,7 +47,7 @@ export default function PerfalyzerPage() {
       inputSchema: { type: "object", properties: {} },
       execute: () => ({
         name: "Perfalyzer",
-        version: "0.1.0",
+        version: "0.1.1",
         homepage: `${SITE_URL}/perfalyzer`,
         docs: PERFALYZER_DOCS_URL,
         releases: RELEASES_URL,
@@ -84,7 +84,7 @@ export default function PerfalyzerPage() {
 
         <section class="mt-4">
           <div class="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-            <span>v0.1.0</span>
+            <span>v0.1.1</span>
             <span>·</span>
             <span>Windows NSIS &amp; MSI Installer</span>
             <span>·</span>
@@ -103,7 +103,7 @@ export default function PerfalyzerPage() {
 
           <div class="mt-7 flex flex-wrap items-center gap-3">
             <a href={RELEASES_URL} rel="noreferrer" target="_blank">
-              <Button>Download Windows Installer (v0.1.0)</Button>
+              <Button>Download Windows Installer (v0.1.1)</Button>
             </a>
             <a href={PERFALYZER_DOCS_URL} rel="external">
               <Button variant="outline">Read the docs</Button>
