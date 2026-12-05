@@ -3,7 +3,7 @@ import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "no
 import { tmpdir } from "node:os"
 import { basename, dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
-import { prepareThemedMermaidSvgDualOutput } from "@dev-centr/mermaid-svg-css-vars"
+import { prepareThemedMermaidSvgDualOutput } from "@devcentr/mermaid-svg-css-vars"
 
 const check = process.argv.includes("--check")
 const root = resolve(import.meta.dirname, "..")
