@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Desktop Tooling mark - the glyph on a restrained steel app tile.
-  Tile is flat brand steel with a thin slate rim; no gradient carries the
-  recognition, so the mark survives flattening and 16 px favicon exports.
-  Glyph geometry is identical to desktop-tooling-glyph.svg (scaled 1.75x).
+  Tile is flat brand steel (#101820) with a thin slate rim (#243140); no
+  gradient carries recognition, so the mark survives flattening and 16 px
+  favicon exports.
+  Glyph geometry is identical to desktop-tooling-glyph.svg (scaled 1.5625x).
 -->
 <svg xmlns="http://www.w3.org/2000/svg"
      viewBox="0 0 256 256"
@@ -11,13 +12,11 @@
      role="img"
      aria-label="Desktop Tooling">
   <title>Desktop Tooling</title>
-  <desc>A two-pane desktop window with a hex-drive socket, on a steel app tile.</desc>
+  <desc>Two cascaded desktop windows with a two-pane Explorer foreground window, on a steel app tile.</desc>
   <rect width="256" height="256" rx="56" fill="#101820"/>
   <rect x="1.25" y="1.25" width="253.5" height="253.5" rx="54.75" fill="none" stroke="#243140" stroke-width="2.5"/>
-  <g transform="translate(23 40.5) scale(1.75)" fill="#E8A838">
-    <rect x="9.25" y="9.25" width="101.5" height="81.5" rx="8" fill="none" stroke="#E8A838" stroke-width="8.5"/>
-    <path d="M 5 25.5 V 17.25 A 12.25 12.25 0 0 1 17.25 5 H 102.75 A 12.25 12.25 0 0 1 115 17.25 V 25.5 Z"/>
-    <rect x="35" y="25.5" width="6" height="61"/>
-    <path fill-rule="evenodd" d="M 96.74 54.25 A 3.5 3.5 0 0 1 96.74 57.75 L 86.76 75.035 A 3.5 3.5 0 0 1 83.729 76.785 L 63.771 76.785 A 3.5 3.5 0 0 1 60.74 75.035 L 50.76 57.75 A 3.5 3.5 0 0 1 50.76 54.25 L 60.74 36.965 A 3.5 3.5 0 0 1 63.771 35.215 L 83.729 35.215 A 3.5 3.5 0 0 1 86.76 36.965 Z M 85.817 55.25 A 1.5 1.5 0 0 1 85.817 56.75 L 80.433 66.076 A 1.5 1.5 0 0 1 79.134 66.826 L 68.366 66.826 A 1.5 1.5 0 0 1 67.067 66.076 L 61.683 56.75 A 1.5 1.5 0 0 1 61.683 55.25 L 67.067 45.924 A 1.5 1.5 0 0 1 68.366 45.174 L 79.134 45.174 A 1.5 1.5 0 0 1 80.433 45.924 Z"/>
+  <g transform="translate(28 28) scale(1.5625)" fill="#E8A838">
+    <path d="M 45 16 H 108 A 12 12 0 0 1 120 28 V 75 A 12 12 0 0 1 108 87 H 104 V 53 A 21 21 0 0 0 83 32 H 33 V 28 A 12 12 0 0 1 45 16 Z"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M 20 41 H 83 A 12 12 0 0 1 95 53 V 100 A 12 12 0 0 1 83 112 H 20 A 12 12 0 0 1 8 100 V 53 A 12 12 0 0 1 20 41 Z M 19 63 V 98 A 3 3 0 0 0 22 101 H 37 V 63 Z M 46 63 V 101 H 81 A 3 3 0 0 0 84 98 V 63 Z"/>
   </g>
 </svg>
