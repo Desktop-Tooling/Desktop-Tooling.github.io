@@ -45,4 +45,9 @@ export const catalog: CatalogItem[] = [
     href: "https://github.com/Desktop-Tooling/Thumbelina",
     blurb: "Multiboot USB sticks: live ISOs, thin Btrfs installs, or both.",
   },
+  {
+    name: "Snip",
+    href: "https://desktop-tooling.github.io/docs/snip/",
+    blurb: "Windows screenshot and markup tool with Draw and Hold shapes and on-image text.",
+  },
 ]
