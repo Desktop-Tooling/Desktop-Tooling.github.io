@@ -5,10 +5,10 @@ See also the link:https://desktop-tooling.github.io/docs/home/changelog/[Desktop
 
 == 2026-12-31
 
-=== Snip catalog and news
+=== Screen Snap catalog and news
 
-* Added Snip to the public catalog and published a news note for the Windows screenshot and markup app.
-* Detail: link:changelog-details/2026-12-31%20-%20snip-catalog.adoc[Snip catalog and news].
+* Added Screen Snap to the public catalog and published a news note for the Windows screenshot and markup app.
+* Detail: link:changelog-details/2026-12-31%20-%20screen-snap-catalog.adoc[Screen Snap catalog and news].
 
 == 2026-11-15
 

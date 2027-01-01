@@ -8,14 +8,14 @@ export type NewsPost = {
 
 export const newsPosts: NewsPost[] = [
   {
-    slug: "snip-screenshot-markup",
-    title: "Snip captures and marks up the screen",
+    slug: "screen-snap-screenshot-markup",
+    title: "Screen Snap captures and marks up the screen",
     date: "2026-12-31",
     summary:
       "A Windows screenshot tool joins the catalog with Draw and Hold shapes and on-image text.",
     paragraphs: [
-      "Snip captures a rectangle, window, full screen, or freeform region, then opens an editor. Pen, highlighter, eraser, shapes, crop, and a Text tool stay on the image, so a short label does not need Paint.",
-      "Draw a line with Pen, keep the button down, and hold still. The stroke becomes a clean line, arrow, rectangle, or oval with handles you can drag. Ctrl+Shift+S starts a snip. The inbox Win+Shift+S shortcut stays with Snipping Tool.",
+      "Screen Snap captures a rectangle, window, full screen, or freeform region, then opens an editor. Pen, highlighter, eraser, shapes, crop, and a Text tool stay on the image, so a short label does not need Paint.",
+      "Draw a line with Pen, keep the button down, and hold still. The stroke becomes a clean line, arrow, rectangle, or oval with handles you can drag. Ctrl+Shift+S starts a snap. The inbox Win+Shift+S shortcut stays with Snipping Tool.",
       "Docs live on the Desktop Tooling hub. Windows installers publish on GitHub Releases.",
     ],
   },

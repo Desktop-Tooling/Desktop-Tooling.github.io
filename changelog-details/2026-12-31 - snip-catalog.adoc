@@ -1,5 +1,0 @@
-= 2026-12-31
-
-== Snip catalog and news
-
-The public catalog now lists Snip, a Windows screenshot and markup app. A news note describes Draw and Hold shapes and on-image text, and points readers at the docs hub and GitHub Releases.

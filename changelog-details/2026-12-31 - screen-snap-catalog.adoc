@@ -1,0 +1,5 @@
+= 2026-12-31
+
+== Screen Snap catalog and news
+
+The public catalog lists Screen Snap, a Windows screenshot and markup app. A news note describes Draw and Hold shapes and on-image text, and points readers at the docs hub and GitHub Releases. The catalog entry was first published as Snip.
