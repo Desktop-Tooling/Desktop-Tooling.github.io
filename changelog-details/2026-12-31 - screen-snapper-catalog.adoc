@@ -1,0 +1,5 @@
+= 2026-12-31
+
+== Screen Snapper catalog name
+
+The public catalog and news note now call the Windows screenshot and markup app Screen Snapper. The docs URL stays `/docs/screen-snap/`. The news slug stays `screen-snap-screenshot-markup`.

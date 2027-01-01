@@ -5,6 +5,11 @@ See also the link:https://desktop-tooling.github.io/docs/home/changelog/[Desktop
 
 == 2026-12-31
 
+=== Screen Snapper catalog name
+
+* Renamed the catalog and news display name from Screen Snap to Screen Snapper.
+* Detail: link:changelog-details/2026-12-31%20-%20screen-snapper-catalog.adoc[Screen Snapper catalog name].
+
 === Screen Snap catalog and news
 
 * Added Screen Snap to the public catalog and published a news note for the Windows screenshot and markup app.

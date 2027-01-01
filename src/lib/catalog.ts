@@ -46,7 +46,7 @@ export const catalog: CatalogItem[] = [
     blurb: "Multiboot USB sticks: live ISOs, thin Btrfs installs, or both.",
   },
   {
-    name: "Screen Snap",
+    name: "Screen Snapper",
     href: "https://desktop-tooling.github.io/docs/screen-snap/",
     blurb: "Windows screenshot and markup tool with Draw and Hold shapes and on-image text.",
   },
