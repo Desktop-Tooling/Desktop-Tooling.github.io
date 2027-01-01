@@ -34,5 +34,6 @@ export const newsPosts: NewsPost[] = [
 ]
 
 export function getNews(slug: string): NewsPost | undefined {
-  return newsPosts.find((post) => post.slug === slug)
+  const resolved = slug === "snip-screenshot-markup" ? "screen-snap-screenshot-markup" : slug
+  return newsPosts.find((post) => post.slug === resolved)
 }
